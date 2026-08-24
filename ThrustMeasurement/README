@@ -1,0 +1,23 @@
+# ThrustMeasurement (ESP32 Firmware)
+
+Firmware project for ESP32 using PlatformIO + Arduino framework.
+
+## Requirements
+- PlatformIO CLI (or VS Code PlatformIO extension)
+- ESP32 board: `esp32doit-devkit-v1`
+
+## Quick Start
+Run commands from this folder (`ThrustMeasurement`):
+
+```powershell
+pio run
+pio run -t upload
+pio device monitor -b 115200
+```
+
+## Project Layout
+- `src\` main firmware entry (`main.cpp`)
+- `include\` shared headers
+- `lib\` project libraries/modules
+- `test\` test sources
+- `platformio.ini` board, libraries, and build settings
